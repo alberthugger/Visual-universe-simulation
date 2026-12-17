@@ -25,7 +25,7 @@
 
 int main(int argc, char *argv[]) {
 
-    const char *windowName = (argc > 1) ? argv[1] : "Star Simulation";
+    const char *windowName = (argc > 1) ? argv[1] : "bertram er sejere end albert";
     SetConfigFlags(FLAG_MSAA_4X_HINT | FLAG_FULLSCREEN_MODE);
     InitWindow(width, height, windowName);
     SetTargetFPS(60);
